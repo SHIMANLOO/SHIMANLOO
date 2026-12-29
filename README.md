@@ -2,7 +2,7 @@
   <a href="https://github.com/SHIMANLOO">
     <img src="https://media.giphy.com/media/yzmRapCKKKUs4n74Ju/giphy.gif" width="150" />
   </a>
-  <h1 align="center">Hi there, I'm Iman Hassan Abadi </h1>
+  <h1 align="center">Hi there, I'm Iman</h1>
   <p align="center">
     A frontend developer who enjoys creating clean, practical, and user-friendly web experiences.
   </p>
