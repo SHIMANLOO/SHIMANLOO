@@ -32,10 +32,6 @@
 
 I am a junior programmer focused on building and improving my skills in web development. I have a good and practical understanding of core web technologies and enjoy creating clean, functional, and well-structured websites. I’m continuously learning and gaining experience through hands-on practice and real projects.
 
-<div>
-  <img src="https://github.com/user-attachments/assets/754f7f48-57b4-4b8f-9054-b21ef7803698" width="300px" align="right" alt="A professional animation coder gif"/>
-</div>
-
 <ul>
   <li>
     <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" alt="Globe Showing Europe" width="25px" align="center" /> Based in <strong>Tehran, Iran</strong>
