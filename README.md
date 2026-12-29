@@ -32,9 +32,9 @@
 
 I am a junior programmer focused on building and improving my skills in web development. I have a good and practical understanding of core web technologies and enjoy creating clean, functional, and well-structured websites. I’m continuously learning and gaining experience through hands-on practice and real projects.
 
-<!-- <div>
+<div>
   <img src="https://github.com/user-attachments/assets/754f7f48-57b4-4b8f-9054-b21ef7803698" width="300px" align="right" alt="A professional animation coder gif"/>
-</div> -->
+</div>
 
 <ul>
   <li>
