@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/SHIMANLOO">
-    <img src="https://media.giphy.com/media/yzmRapCKKKUs4n74Ju/giphy.gif" width="170" />
+    <img src="https://media.giphy.com/media/yzmRapCKKKUs4n74Ju/giphy.gif" width="150" />
   </a>
   <h1 align="center">Hi there, I'm Iman Hassan Abadi </h1>
   <p align="center">
